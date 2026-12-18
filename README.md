@@ -4,10 +4,6 @@
 [![rank](https://make.fun/badge/best-card-game-20261218-0000/Poorya0128/rookery/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 [![reward](https://make.fun/badge/best-card-game-20261218-0000/Poorya0128/rookery/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
-> Badge note: owner `Poorya0128`, repo `rookery` — the GitHub repository is
-> not yet created, so the rank/reward badges are placeholders until it exists
-> and an entry is submitted.
-
 ROOKERY is a rooftop card duel for desktop Chrome. You are the keeper of a
 rooftop rookery; five rival birds — from Pipkin the Finch to Sovereign
 Corvus — challenge your court across three perches. Every round you spend
