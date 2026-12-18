@@ -1,0 +1,196 @@
+{
+ "1-table.jpg": {
+  "clarity": {
+   "confidence": 0.49294921640845957,
+   "score": 1.2386883560967596,
+   "probabilities": {
+    "2": 0.33301131517698457,
+    "1": 0.5726657257427905,
+    "0": 0.09432295908022492
+   },
+   "legend": {
+    "0": "0 unreadable",
+    "2": "2 crisp, numbers and suits readable small",
+    "1": "1 partly readable"
+   },
+   "type": "score"
+  },
+  "depth": {
+   "confidence": 0.7178367635912843,
+   "score": 1.8317430297869888,
+   "probabilities": {
+    "1": 0.15476503564207816,
+    "0": 0.006745967285466592,
+    "2": 0.8384889970724553
+   },
+   "legend": {
+    "1": "1 some",
+    "0": "0 none",
+    "2": "2 rich depth visible"
+   },
+   "type": "score"
+  },
+  "originality": {
+   "confidence": 0.5496861368370075,
+   "score": 1.67710519660623,
+   "probabilities": {
+    "2": 0.6973073868485816,
+    "0": 0.020202190242351526,
+    "1": 0.28249042290906684
+   },
+   "legend": {
+    "2": "2 strong unique identity",
+    "1": "1 some identity",
+    "0": "0 generic"
+   },
+   "type": "score"
+  },
+  "win_shot": {
+   "confidence": 0.7659953091985895,
+   "noul": 0.7659953091985895,
+   "type": "noul"
+  },
+  "win": {
+   "confidence": 0.7351758705948251,
+   "noul": 0.26482412940517486,
+   "type": "noul"
+  },
+  "top50": {
+   "confidence": 0.5525316913412925,
+   "noul": 0.4474683086587075,
+   "type": "noul"
+  },
+  "polish": {
+   "confidence": 0.4915401773818149,
+   "score": 1.584537609762132,
+   "probabilities": {
+    "0": 0.027382788528399933,
+    "2": 0.611920398290532,
+    "1": 0.360696813181068
+   },
+   "legend": {
+    "2": "2 beautiful, crafted",
+    "1": "1 decent",
+    "0": "0 rough"
+   },
+   "type": "score"
+  },
+  "complete": {
+   "confidence": 0.5810428463891694,
+   "score": 1.2716468171842448,
+   "probabilities": {
+    "1": 0.6964352803976879,
+    "2": 0.28760576839327845,
+    "0": 0.015958951209033713
+   },
+   "legend": {
+    "1": "1 partial",
+    "2": "2 complete card game clearly shown",
+    "0": "0 not a card game"
+   },
+   "type": "score"
+  },
+  "clutter": {
+   "confidence": 0.7527335921389027,
+   "noul": 0.2472664078610974,
+   "type": "noul"
+  }
+ },
+ "contact.jpg": {
+  "originality": {
+   "confidence": 0.5374460642634324,
+   "score": 1.6616063767592029,
+   "probabilities": {
+    "1": 0.2946954660077332,
+    "2": 0.6834554553757348,
+    "0": 0.0218490786165319
+   },
+   "legend": {
+    "2": "2 strong unique identity",
+    "1": "1 some identity",
+    "0": "0 generic"
+   },
+   "type": "score"
+  },
+  "win": {
+   "confidence": 0.7172343728378082,
+   "noul": 0.7172343728378082,
+   "type": "noul"
+  },
+  "clarity": {
+   "confidence": 0.5724040831400095,
+   "score": 1.0088690513341603,
+   "probabilities": {
+    "2": 0.2157111113499064,
+    "1": 0.5774468286343475,
+    "0": 0.2068420600157461
+   },
+   "legend": {
+    "2": "2 crisp, numbers and suits readable small",
+    "1": "1 partly readable",
+    "0": "0 unreadable"
+   },
+   "type": "score"
+  },
+  "polish": {
+   "confidence": 0.49570154657569243,
+   "score": 1.5884765501066767,
+   "probabilities": {
+    "1": 0.3630337386337613,
+    "2": 0.6127214057364576,
+    "0": 0.02424485562978106
+   },
+   "legend": {
+    "0": "0 rough",
+    "2": "2 beautiful, crafted",
+    "1": "1 decent"
+   },
+   "type": "score"
+  },
+  "complete": {
+   "confidence": 0.7939902275751441,
+   "score": 1.884667197403607,
+   "probabilities": {
+    "0": 0.008442862298085071,
+    "1": 0.09844707800022276,
+    "2": 0.8931100597016922
+   },
+   "legend": {
+    "0": "0 not a card game",
+    "1": "1 partial",
+    "2": "2 complete card game clearly shown"
+   },
+   "type": "score"
+  },
+  "top50": {
+   "confidence": 0.7495977362783319,
+   "noul": 0.7495977362783319,
+   "type": "noul"
+  },
+  "clutter": {
+   "confidence": 0.6748005614718182,
+   "noul": 0.3251994385281818,
+   "type": "noul"
+  },
+  "depth": {
+   "confidence": 0.7556051020684277,
+   "score": 1.8586288666781583,
+   "probabilities": {
+    "1": 0.12988204129062045,
+    "2": 0.8643734126937689,
+    "0": 0.005744546015610686
+   },
+   "legend": {
+    "0": "0 none",
+    "1": "1 some",
+    "2": "2 rich depth visible"
+   },
+   "type": "score"
+  },
+  "win_shot": {
+   "confidence": 0.8554916944220443,
+   "noul": 0.8554916944220443,
+   "type": "noul"
+  }
+ }
+}

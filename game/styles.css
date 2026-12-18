@@ -1,0 +1,25 @@
+/* ROOKERY shell: dark walnut backdrop, exact 16:10 canvas fit, gold focus ring. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  background: radial-gradient(120% 120% at 50% 30%, #1d2b24 0%, #101a15 55%, #0a0f0c 100%);
+  color: #f3ead2;
+  font-family: Georgia, "Times New Roman", serif;
+  overflow: hidden;
+}
+#stage {
+  height: 100vh; height: 100dvh;
+  display: flex; align-items: center; justify-content: center;
+}
+canvas {
+  display: block;
+  width: min(100vw, calc(100vh * 1.6));
+  width: min(100vw, calc(100dvh * 1.6));
+  aspect-ratio: 1280 / 800;
+  background: #14231c;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 2px #3a2f1c;
+  outline: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+canvas:focus-visible { box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 3px #d4a43c; }
